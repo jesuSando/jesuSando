@@ -1,43 +1,11 @@
 # 👋 Hi there
 
-## 🚀 Tech Stack
+ <img src="banner.svg" alt="jesuSando - making things and learning how they work" width="100%">
 
-<table align="center">
-<tr>
-<td valign="top" width="50%">
+Hey, I'm Jesús. I'm a Computer Programming Analyst currently studying Computer Science Engineering.
 
-### 🧠 Core
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,react,nextjs,express&perline=4" />
-</p>
+I'm interested in software development and pretty much anything that involves creating things. Outside of coding, I spend time exploring music, game development, 3D modeling, video editing and drawing.
 
-</td>
-<td valign="top" width="50%">
+This GitHub is a collection of projects, experiments and things I've been learning along the way.
 
-### 🗄️ Data & Backend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sequelize,django&perline=4" />
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-### 🎨 Frontend UI
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,astro,angular&perline=4" />
-</p>
-
-</td>
-<td valign="top">
-
-### ⚙️ DevOps & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman,vercel,netlify&perline=4" />
-</p>
-
-</td>
-</tr>
-</table>
+Feel free to take a look around.
