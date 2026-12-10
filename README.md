@@ -1,6 +1,6 @@
 # 👋 Hi there
 
- <img src="banner.svg" alt="jesuSando - making things and learning how they work" width="100%">
+<img src="./banner.svg?v=3" alt="jesuSando - making things and learning how they work" width="100%">
 
 Hey, I'm Jesús. I'm a Computer Programming Analyst currently studying Computer Science Engineering.
 
