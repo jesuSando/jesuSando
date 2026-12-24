@@ -37,9 +37,3 @@ Outside of tech, I'm drawn to art in its many forms — especially video editing
     <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
 </p>
-
----
-
-<p align="center">
-  <em>Always learning, always creating.</em>
-</p>
